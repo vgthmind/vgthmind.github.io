@@ -619,3 +619,15 @@ html.has-custom-cursor.cursor-active .cursor-ring{opacity:1;}
 @media (prefers-reduced-motion:reduce){
   .back-to-top{transition:opacity .15s ease,visibility 0s linear;}
 }
+
+/* ---------- Sobriété (nov. 2026) : moins d'effets décoratifs ---------- */
+body{background:var(--bg,#EDEEEC)!important;background-image:none!important}
+.seam{height:1px;background:var(--ink,#15171A);opacity:.18}
+.seam::after{display:none}
+.chnum{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--ink,#15171A);opacity:.14;font-size:clamp(48px,6vw,88px)}
+.chapter-head .accent-rule{display:none}
+.chapter.tint::after,.chapter::before{display:none}
+.logo-burst,.blob-1,.blob-2,.blob-3{display:none}
+.cover-skills{display:block;line-height:1.8;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--steel);max-width:62ch;margin-top:18px}
+.cover-skills span{border:0;padding:0;border-radius:0}
+.progress-bar,.cursor-dot,.cursor-ring{display:none}
