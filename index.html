@@ -9,13 +9,16 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="vgthmind — portfolio">
 <meta property="og:description" content="Vêtements faits main à Vitry-sur-Seine : collections, pièces de scène et sur-mesure.">
-<meta property="og:image" content="assets/cover/cover.jpg">
+<meta property="og:url" content="https://vgthmind.github.io/">
+<meta property="og:image" content="https://vgthmind.github.io/assets/cover/cover.jpg">
+<meta property="og:image:width" content="2200">
+<meta property="og:image:height" content="1400">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="vgthmind — portfolio">
 <meta name="twitter:description" content="Vêtements faits main à Vitry-sur-Seine : collections, pièces de scène et sur-mesure.">
-<meta name="twitter:image" content="assets/cover/cover.jpg">
+<meta name="twitter:image" content="https://vgthmind.github.io/assets/cover/cover.jpg">
 <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=20261213">
 <link rel="preload" as="image" href="assets/cover/cover.jpg" fetchpriority="high">
 </head>
 <body>
@@ -70,6 +73,13 @@
       <div class="cover-content">
         <h1>vgthmind</h1>
         <p class="role" data-en="Handmade clothing · Vitry-sur-Seine, France">Vêtements faits main · Vitry-sur-Seine</p>
+        <div class="cover-actions mono">
+          <a class="btn" href="https://www.vgthmind.org/products/" data-en="Shop">Boutique</a>
+          <a class="btn" href="https://www.vgthmind.org/sur-demande/" data-en="Custom-made">Sur-mesure</a>
+          <a class="btn" href="https://vgthmind.org/pro/?mode=location" data-en="Rental">Location</a>
+          <a class="btn" href="https://www.vgthmind.org/pro/" data-en="For stores">Pour les boutiques</a>
+          <a class="btn btn-main" href="mailto:contact@vgthmind.org" data-en="Contact me">Me contacter</a>
+        </div>
         <p class="pitch" data-en="I design, draft the pattern, cut, sew and finish every piece myself, and airbrush-paint some of them. Here: my three collections since 2022, pieces worn in music videos and on stage, custom commissions and small runs.">Je dessine, fais le patron, coupe, couds et finis chaque pièce moi-même, et j'en peins une partie à l'aérographe. Ici : mes trois collections depuis 2022, les pièces portées en clip et sur scène, le sur-mesure et les petites séries.</p>
         <div class="cover-skills mono" data-en="Technical drawing / Pattern making / Draping / Hand and machine sewing / Upcycling / Airbrush / Screen printing / Laser cutting / Flocking / Adobe Suite">
           Dessin technique / Patronage / Moulage / Couture main et machine / Upcycling / Aérographe / Sérigraphie / Découpe laser / Flocage / Suite Adobe
@@ -102,7 +112,7 @@
 
         <figure class="g-6" style="aspect-ratio:16/9;"><img loading="lazy" decoding="async" src="assets/ch1/t6.jpg" alt="Tenue 6 de la Première Collection 2022" style="object-position:center 22%;"><figcaption data-en="Look 06">Tenue 06</figcaption></figure>
         <figure class="g-6" style="aspect-ratio:16/9;">
-          <video preload="metadata" src="assets/ch1/studio.mp4" controls playsinline></video>
+          <video preload="metadata" poster="assets/posters/studio.jpg" src="assets/ch1/studio.mp4" controls playsinline></video>
           <figcaption data-en="Studio video">Vidéo studio</figcaption>
         </figure>
       </div>
@@ -174,7 +184,7 @@
 
       <div class="grid">
         <figure class="g-12" style="aspect-ratio:16/9;">
-          <video preload="metadata" src="assets/vgthm23/video.mp4" controls playsinline></video>
+          <video preload="metadata" poster="assets/posters/video.jpg" src="assets/vgthm23/video.mp4" controls playsinline></video>
           <figcaption style="text-align:center;" data-en="Collection film — VGTHM, 2023">Film de collection — VGTHM, 2023</figcaption>
         </figure>
       </div>
@@ -266,24 +276,28 @@
         <p class="carousel-count mono" style="margin-top:2px;" data-en="Hover over a photo to enlarge it">Survoler une photo pour l'agrandir</p>
       </div>
 
-      <div style="display:flex;align-items:center;gap:16px;margin:56px 0 28px;">
+      <div id="clips" style="display:flex;align-items:center;gap:16px;margin:56px 0 28px;">
         <div style="height:1px;flex:1;background:var(--line);"></div>
         <p class="eyebrow mono" style="margin:0;" data-en="Music videos">Clips</p>
         <div style="height:1px;flex:1;background:var(--line);"></div>
       </div>
       <div class="clip-player">
         <div class="clip-video-wrap">
-          <video preload="metadata" controls playsinline src="assets/vgtape2/clips/brum-trou2viper.mp4"></video>
+          <video preload="metadata" controls playsinline poster="assets/posters/brum-trou2viper.jpg" src="assets/vgtape2/clips/brum-trou2viper.mp4"></video>
           <div class="clip-loading"><span class="clip-loading-spinner"></span><span class="clip-loading-label" data-en="Loading…">Chargement…</span></div>
         </div>
         <div class="clip-tabs">
-          <button class="clip-tab active" data-src="assets/vgtape2/clips/brum-trou2viper.mp4">BRUM — Trou 2Viper</button>
-          <button class="clip-tab" data-src="assets/vgtape2/clips/coeurco-scamcard.mp4">COEURCO — Scamcard ATM</button>
-          <button class="clip-tab" data-src="assets/vgtape2/clips/heymikey-marchemarche.mp4">HEYMIKEY! — Marche Marche</button>
-          <button class="clip-tab" data-src="assets/vgtape2/clips/kidoy-cashmisere.mp4">KID.OY — Cash Misère</button>
-          <button class="clip-tab" data-src="assets/vgtape2/clips/kurancanto-croiselesdoigts.mp4">KURANCANTO — Croise les doigts</button>
-          <button class="clip-tab" data-src="assets/vgtape2/clips/yalifay-prettyface.mp4">YALIFAY — Pretty Face</button>
+          <button class="clip-tab active" data-poster="assets/posters/brum-trou2viper.jpg" data-src="assets/vgtape2/clips/brum-trou2viper.mp4">BRUM — Trou 2Viper</button>
+          <button class="clip-tab" data-poster="assets/posters/coeurco-scamcard.jpg" data-src="assets/vgtape2/clips/coeurco-scamcard.mp4">COEURCO — Scamcard ATM</button>
+          <button class="clip-tab" data-poster="assets/posters/heymikey-marchemarche.jpg" data-src="assets/vgtape2/clips/heymikey-marchemarche.mp4">HEYMIKEY! — Marche Marche</button>
+          <button class="clip-tab" data-poster="assets/posters/kidoy-cashmisere.jpg" data-src="assets/vgtape2/clips/kidoy-cashmisere.mp4">KID.OY — Cash Misère</button>
+          <button class="clip-tab" data-poster="assets/posters/kurancanto-croiselesdoigts.jpg" data-src="assets/vgtape2/clips/kurancanto-croiselesdoigts.mp4">KURANCANTO — Croise les doigts</button>
+          <button class="clip-tab" data-poster="assets/posters/yalifay-prettyface.jpg" data-src="assets/vgtape2/clips/yalifay-prettyface.mp4">YALIFAY — Pretty Face</button>
         </div>
+      </div>
+      <div class="actions mono">
+        <a class="btn btn-main" href="https://vgthmind.org/pro/?mode=location" data-en="Rent a piece for a video">Louer une pièce pour un clip</a>
+        <a class="btn" href="mailto:contact@vgthmind.org" data-en="Contact me">Me contacter</a>
       </div>
       <a class="chapter-next mono" href="#ch-horscollec" data-en="Next chapter — Beyond collections →">Chapitre suivant — Hors collection →</a>
     </section>
@@ -298,7 +312,7 @@
         <p data-en="Outside the collections: collaborations with content creators and artists (pieces lent or rented for stage and music videos), and sewn/airbrushed pieces made in 2024-2026 independently of any drop.">En dehors des collections : collaborations avec des créateurs de contenu et des artistes (pièces prêtées ou louées pour la scène et les clips), et pièces couture/aérographe produites en 2024-2026 indépendamment de tout drop.</p>
       </div>
 
-      <div class="chapter-head" style="margin-top:8px;">
+      <div class="chapter-head" id="collabs" style="margin-top:8px;">
         <p class="eyebrow mono" data-en="Content creator collaborations">Collaborations créateurs de contenu</p>
         <p class="blurb" style="max-width:56ch;" data-en="Pieces worn and styled by content creators in YouTube videos, on the red carpet or at showcases.">Pièces portées et mises en scène par des créateurs de contenu, en vidéo YouTube, sur tapis rouge ou en showcase.</p>
       </div>
@@ -310,6 +324,10 @@
         <figure class="g-4 tall"><img loading="lazy" decoding="async" src="assets/horscollection/collab4.jpg" alt="Pièce vgthmind portée par Idkbutimleila"><figcaption>Idkbutimleila</figcaption></figure>
         <figure class="g-4 tall"><img loading="lazy" decoding="async" src="assets/horscollection/collab5.jpg" alt="Pièce vgthmind portée par Isaak Dessaux"><figcaption>Isaak Dessaux</figcaption></figure>
         <figure class="g-4 tall"><img loading="lazy" decoding="async" src="assets/horscollection/collab6.jpg" alt="Pièce vgthmind portée par Michou et Anyme"><figcaption data-en="Michou and Anyme">Michou et Anyme</figcaption></figure>
+      </div>
+      <div class="actions mono">
+        <a class="btn btn-main" href="https://vgthmind.org/pro/?mode=location" data-en="Rent a piece">Louer une pièce</a>
+        <a class="btn" href="https://www.vgthmind.org/sur-demande/" data-en="Suggest a collab">Proposer une collab</a>
       </div>
 
       <div class="chapter-head" style="margin-top:64px;">
@@ -380,16 +398,16 @@
         <p data-en="Special commissions designed piece by piece: built-in electronics, repurposed materials, specific technical constraints every time.">Commandes spéciales conçues pièce par pièce : électronique intégrée, matières détournées, contraintes techniques précises à chaque fois.</p>
       </div>
 
-      <div style="display:flex;align-items:center;gap:16px;margin:8px 0 28px;">
+      <div id="robotique" style="display:flex;align-items:center;gap:16px;margin:8px 0 28px;">
         <div style="height:1px;flex:1;background:var(--line);"></div>
         <p class="eyebrow mono" style="margin:0;" data-en="01 — Sound vest, new version">01 — Gilet son, nouvelle version</p>
         <div style="height:1px;flex:1;background:var(--line);"></div>
       </div>
       <p class="blurb" style="max-width:60ch;margin-bottom:20px;" data-en="The current model, for the Unitree G1 humanoid robot: built-in sound system with a speaker on the chest and one on the back, zipped compartment for the electronics, metal buckle straps and a removable name patch. Plain turquoise, or blue-white-red painted by hand.">Le modèle actuel, pour le robot humanoïde Unitree G1 : système son intégré avec une enceinte devant et une dans le dos, compartiment zippé pour l'électronique, sangles à boucles métal et patch au nom du robot amovible. Turquoise uni, ou bleu-blanc-rouge peint à la main.</p>
       <div class="grid">
-        <figure class="g-4" style="aspect-ratio:9/16;"><video preload="metadata" src="assets/mesure/gilet-v2-turquoise.mp4" controls="" muted="" playsinline=""></video></figure>
-        <figure class="g-4" style="aspect-ratio:9/16;"><video preload="metadata" src="assets/mesure/gilet-v2-tricolore.mp4" controls="" muted="" playsinline=""></video></figure>
-        <figure class="g-4" style="aspect-ratio:9/16;"><video preload="metadata" src="assets/mesure/gilet-v2-atelier.mp4" controls="" muted="" playsinline=""></video></figure>
+        <figure class="g-4" style="aspect-ratio:9/16;"><video preload="metadata" poster="assets/posters/gilet-v2-turquoise.jpg" src="assets/mesure/gilet-v2-turquoise.mp4" controls="" muted="" playsinline=""></video></figure>
+        <figure class="g-4" style="aspect-ratio:9/16;"><video preload="metadata" poster="assets/posters/gilet-v2-tricolore.jpg" src="assets/mesure/gilet-v2-tricolore.mp4" controls="" muted="" playsinline=""></video></figure>
+        <figure class="g-4" style="aspect-ratio:9/16;"><video preload="metadata" poster="assets/posters/gilet-v2-atelier.jpg" src="assets/mesure/gilet-v2-atelier.mp4" controls="" muted="" playsinline=""></video></figure>
       </div>
       <div class="grid" style="margin-top:14px;">
         <figure class="g-4 tall"><img loading="lazy" decoding="async" src="assets/mesure/v2-robot.jpg" alt="Gilet son turquoise porté par le robot"></figure>
@@ -399,6 +417,10 @@
         <figure class="g-4 tall"><img loading="lazy" decoding="async" src="assets/mesure/v2-poche.jpg" alt="Poche zippée du gilet bleu-blanc-rouge"></figure>
         <figure class="g-4 tall"><img loading="lazy" decoding="async" src="assets/mesure/v2-interieur.jpg" alt="Intérieur du compartiment électronique"></figure>
       </div>
+      <div class="actions mono">
+        <a class="btn btn-main" href="https://www.vgthmind.org/sur-demande/" data-en="Order a custom vest">Commander un gilet sur-mesure</a>
+        <a class="btn" href="mailto:contact@vgthmind.org" data-en="Contact me">Me contacter</a>
+      </div>
 
       <div style="display:flex;align-items:center;gap:16px;margin:56px 0 28px;">
         <div style="height:1px;flex:1;background:var(--line);"></div>
@@ -407,7 +429,7 @@
       </div>
       <div class="grid">
         <figure class="g-5" style="aspect-ratio:9/16;max-width:340px;">
-          <video preload="metadata" src="assets/mesure/gilet.mp4" controls="" playsinline=""></video>
+          <video preload="metadata" poster="assets/posters/gilet.jpg" src="assets/mesure/gilet.mp4" controls="" playsinline=""></video>
         </figure>
         <div class="g-7" style="display:flex;flex-direction:column;justify-content:center;padding:8px 16px;">
           <p class="eyebrow mono" style="margin-bottom:8px;" data-en="Bulletproof-style vest">Gilet pare-balles</p>
@@ -466,7 +488,7 @@
         </figure>
 
         <figure class="g-6 tall">
-          <video preload="metadata" src="assets/petites/shorts.mp4" controls playsinline></video>
+          <video preload="metadata" poster="assets/posters/shorts.jpg" src="assets/petites/shorts.mp4" controls playsinline></video>
           <figcaption>Shorts</figcaption>
         </figure>
       </div>
@@ -500,12 +522,12 @@
   </div>
 
   <script src="js/lang.js"></script>
-  <script src="js/clip-player.js"></script>
+  <script src="js/clip-player.js?v=20261213"></script>
   <script src="js/carousel.js"></script>
   <script src="js/mobile-nav.js"></script>
   <script src="js/parallax.js"></script>
   <script src="js/reveal.js"></script>
-  <script src="js/marquee-lightbox.js"></script>
+  <script src="js/marquee-lightbox.js?v=20261213"></script>
   <script src="js/scrollspy.js"></script>
   <script src="js/back-to-top.js"></script>
   <script src="js/nav-preview.js"></script>

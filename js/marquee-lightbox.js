@@ -166,3 +166,18 @@ if (document.readyState === 'loading') {
 } else {
   initMarqueeLightbox();
 }
+
+// Safari iPhone ne charge pas les images "lazy" d'une bande animee : on les charge a l'approche.
+(function () {
+  function load(wrap) {
+    wrap.querySelectorAll('img[loading="lazy"]').forEach(function (img) { img.loading = 'eager'; });
+  }
+  var wraps = document.querySelectorAll('.marquee-wrap');
+  if (!('IntersectionObserver' in window)) return wraps.forEach(load);
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { load(e.target); io.unobserve(e.target); }
+    });
+  }, { rootMargin: '900px 0px' });
+  wraps.forEach(function (w) { io.observe(w); });
+})();

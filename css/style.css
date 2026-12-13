@@ -639,3 +639,22 @@ body{background:var(--bg,#EDEEEC)!important;background-image:none!important}
 .lang a:hover,.lang button:hover{color:var(--ink)}
 .lang-m{display:none}
 @media (max-width:860px){.lang-m{display:flex;flex-shrink:0;margin:0 18px 0 0;white-space:nowrap}}
+
+/* Boutons d'action et liens vers les offres */
+.btn{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 16px;border:1px solid var(--ink);color:var(--ink);background:rgba(247,247,245,0.85);text-decoration:none;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn-main{background:var(--ink);color:var(--bg)}
+.btn-main:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.cover-actions{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+#collabs,#clips,#robotique{scroll-margin-top:72px}
+@media (max-width:860px){
+  .cover-actions{display:grid;grid-template-columns:1fr 1fr}
+  .cover-actions .btn-main{grid-column:1/-1}
+  .actions{flex-direction:column}
+}
+/* Bandes defilantes au tactile : hauteur fixe et pas de masque (Safari iPhone) */
+@media (hover:none),(max-width:860px){
+  .marquee-item:not(.contain){height:267px}
+  .marquee-row{-webkit-mask-image:none;mask-image:none}
+}

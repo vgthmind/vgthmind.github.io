@@ -13,6 +13,7 @@ document.addEventListener('DOMContentLoaded', function () {
         tabs.forEach(function (t) { t.classList.remove('active'); });
         tab.classList.add('active');
         wrap.classList.add('loading');
+        video.poster = tab.dataset.poster || '';
         video.src = tab.dataset.src;
         video.play();
       });
